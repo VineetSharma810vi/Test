@@ -7,3 +7,7 @@ def fib(n):
     print(result)
     return result
 print(fib(5))
+
+while True:
+    print('hello world')
+    break
